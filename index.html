@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soundbar Box 3D Preview</title>
+    
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.3.0/model-viewer.min.js"></script>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #1a1a1a; /* Dark background for a premium look */
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-top: 0;
+            color: #aaaaaa;
+        }
+
+        /* 3D Viewer Styling */
+        model-viewer {
+            width: 80%;
+            max-width: 800px;
+            height: 500px;
+            background-color: #2a2a2a;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Mera Soundbar Box Design</h1>
+    <p>3D model ko rotate aur zoom karne ke liye mouse ya touch ka use karein</p>
+
+    <model-viewer 
+        src="soundbar_box.glb" 
+        alt="A 3D model of a soundbar box" 
+        auto-rotate 
+        camera-controls 
+        shadow-intensity="1.5"
+        exposure="1"
+        environment-image="neutral">
+    </model-viewer>
+
+</body>
+</html>
